@@ -1,0 +1,5 @@
+name=input("Enter your name: ")
+length1 = len(name)
+print("Length of string: ", length1)
+print("First character of string: ", name[0])
+print("Last Character: ",name[length1-1])

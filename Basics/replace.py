@@ -1,0 +1,5 @@
+str1 = input("Enter the string: ")
+str2 = input("Enter the string to be replaced: ")
+str3 = input("Enter the string to replace with: ")
+new_str = str1.replace(str2, str3)
+print("New String is : ", new_str)
